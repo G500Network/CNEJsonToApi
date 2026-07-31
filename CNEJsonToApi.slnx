@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ConsoleApp1/ConsoleApp1.csproj" />
+  <Project Path="ReporteObligacion_CNE/ReporteObligacion_CNE.csproj" Id="b947de25-0acd-4421-bc24-f7e201c28a05" />
+</Solution>

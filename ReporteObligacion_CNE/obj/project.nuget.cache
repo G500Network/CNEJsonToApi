@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "0ZYlgoTJA8Y=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\josefina.jeronimo\\source\\repos\\ConsoleApp1\\ReporteObligacion_CNE\\ReporteObligacion_CNE.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\josefina.jeronimo\\.nuget\\packages\\restsharp\\114.0.0\\restsharp.114.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
